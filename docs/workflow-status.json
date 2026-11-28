@@ -1,6 +1,6 @@
 {
-  "run_id": "46119599269",
-  "event": "workflow_dispatch",
-  "finished_at": "2026-11-28T07:08:44Z",
-  "status": "success"
+  "run_id": "46149836768",
+  "event": "schedule",
+  "started_at": "2026-11-28T13:29:21Z",
+  "status": "running"
 }
