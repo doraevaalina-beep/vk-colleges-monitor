@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T13:30:03.154413Z",
+  "checked_at": "2026-11-28T21:15:09.231739Z",
   "api_version": "5.199",
   "source_count": 70,
   "ok": [
@@ -12,7 +12,7 @@
     {
       "source": "https://vk.com/sst_rm",
       "community": "Саранский строительный техникум",
-      "latest_post_id": 14742,
+      "latest_post_id": 14743,
       "fetched": 20
     },
     {
@@ -24,13 +24,13 @@
     {
       "source": "https://vk.com/club181850079",
       "community": "ГБПОУ РМ \"Ардатовский аграрный техникум\"",
-      "latest_post_id": 4761,
+      "latest_post_id": 4763,
       "fetched": 20
     },
     {
       "source": "https://vk.com/ipc_hgo_mlclass_fv_informatica",
       "community": "Ичалковский педагогический колледж",
-      "latest_post_id": 6743,
+      "latest_post_id": 6754,
       "fetched": 20
     },
     {
@@ -48,7 +48,7 @@
     {
       "source": "https://vk.com/public80925441",
       "community": "Атяшевский аграрный техникум",
-      "latest_post_id": 1752,
+      "latest_post_id": 1754,
       "fetched": 20
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 80828,
+      "latest_post_id": 80842,
       "fetched": 20
     },
     {
@@ -102,7 +102,7 @@
     {
       "source": "https://vk.com/tkmmp",
       "community": "ГБПОУ РМ \"ТКММП им. Ю.В. Тутукова\"",
-      "latest_post_id": 176718,
+      "latest_post_id": 176792,
       "fetched": 20
     },
     {
@@ -174,7 +174,7 @@
     {
       "source": "https://vk.com/public216577930",
       "community": "Гимназия №19 | г. Саранск",
-      "latest_post_id": 3568,
+      "latest_post_id": 3569,
       "fetched": 20
     },
     {
@@ -210,7 +210,7 @@
     {
       "source": "https://vk.com/club819936",
       "community": "МОУ \"Гимназия № 23\" г. о. Саранск",
-      "latest_post_id": 11536,
+      "latest_post_id": 11542,
       "fetched": 20
     },
     {
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15242,
+      "latest_post_id": 15271,
       "fetched": 20
     },
     {
@@ -270,7 +270,7 @@
     {
       "source": "https://vk.com/public171422852",
       "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6320,
+      "latest_post_id": 6323,
       "fetched": 20
     },
     {
@@ -282,7 +282,7 @@
     {
       "source": "https://vk.com/club166449275",
       "community": "Школа №9 | г.Саранск",
-      "latest_post_id": 8596,
+      "latest_post_id": 8610,
       "fetched": 20
     },
     {
@@ -294,7 +294,7 @@
     {
       "source": "https://vk.com/public1571309",
       "community": "МОУ СРЕДНЯЯ ШКОЛА  32 г.о.Саранск",
-      "latest_post_id": 26863,
+      "latest_post_id": 26875,
       "fetched": 20
     },
     {
@@ -324,25 +324,25 @@
     {
       "source": "https://vk.com/public171854359",
       "community": "МОУ «СОШ №22»",
-      "latest_post_id": 9011,
+      "latest_post_id": 9016,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public164250189",
       "community": "Школа №24| Саранск",
-      "latest_post_id": 5177,
+      "latest_post_id": 5178,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club526150",
       "community": "МОУ «Школа № 30» г. Саранск Республика Мордовия",
-      "latest_post_id": 6798,
+      "latest_post_id": 6801,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public142331459",
       "community": "МОУ «Ялгинская СОШ» корпус 1 | Саранск",
-      "latest_post_id": 7502,
+      "latest_post_id": 7504,
       "fetched": 20
     },
     {
@@ -420,16 +420,10 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 45,
-  "mirrored_photos": 37,
-  "published_photos": 483,
-  "image_errors": [
-    {
-      "post_url": "https://vk.com/wall-195117146_3959",
-      "photo_url": "https://sun9-50.userapi.com/s/v1/ig2/fz7-RoBJOjQpmr_iFb8nFrHKNT2Dlbh2FUYW_ntlT3njfA18gNivNB7aXZ3G9fwAtEcNYN-5OYTx3kzK5Wv5f5sV.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x181,360x271,480x361,540x407,640x482,720x542,1080x813,1280x964,1440x1084,1920x1446&from=bu&cs=1280x0",
-      "error": "404 Client Error: Not Found for url: https://sun9-50.userapi.com/s/v1/ig2/fz7-RoBJOjQpmr_iFb8nFrHKNT2Dlbh2FUYW_ntlT3njfA18gNivNB7aXZ3G9fwAtEcNYN-5OYTx3kzK5Wv5f5sV.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x181,360x271,480x361,540x407,640x482,720x542,1080x813,1280x964,1440x1084,1920x1446&"
-    }
-  ],
+  "new_posts": 30,
+  "mirrored_photos": 26,
+  "published_photos": 412,
+  "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
   "reused_visuals": 0,
