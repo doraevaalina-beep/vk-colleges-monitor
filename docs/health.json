@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T21:15:09.231739Z",
+  "checked_at": "2026-11-29T02:34:00.187175Z",
   "api_version": "5.199",
   "source_count": 70,
   "ok": [
@@ -36,7 +36,7 @@
     {
       "source": "https://vk.com/rjpt_baikuzova",
       "community": "ГБПОУ РМ  \"РТЖГТ им. А.П. Байкузова\"",
-      "latest_post_id": 2448,
+      "latest_post_id": 2450,
       "fetched": 20
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 80842,
+      "latest_post_id": 80869,
       "fetched": 20
     },
     {
@@ -168,7 +168,7 @@
     {
       "source": "https://vk.com/club103710305",
       "community": "МОУ \"Школа №27\" г. Саранск Республика Мордовия",
-      "latest_post_id": 4377,
+      "latest_post_id": 4379,
       "fetched": 20
     },
     {
@@ -324,7 +324,7 @@
     {
       "source": "https://vk.com/public171854359",
       "community": "МОУ «СОШ №22»",
-      "latest_post_id": 9016,
+      "latest_post_id": 9023,
       "fetched": 20
     },
     {
@@ -420,9 +420,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 30,
-  "mirrored_photos": 26,
-  "published_photos": 412,
+  "new_posts": 4,
+  "mirrored_photos": 2,
+  "published_photos": 414,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
