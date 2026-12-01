@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-01T14:38:31.816451Z",
+  "checked_at": "2026-12-01T15:48:07.471444Z",
   "api_version": "5.199",
   "source_count": 70,
   "ok": [
@@ -78,7 +78,7 @@
     {
       "source": "https://vk.com/stppp_professionalitet",
       "community": "Саранский техникум пищевой промышленности",
-      "latest_post_id": 5012,
+      "latest_post_id": 5013,
       "fetched": 20
     },
     {
@@ -108,7 +108,7 @@
     {
       "source": "https://vk.com/official_page_sgpek",
       "community": "ГБПОУ РМ \"СГПЭК\"",
-      "latest_post_id": 11301,
+      "latest_post_id": 11304,
       "fetched": 20
     },
     {
@@ -150,7 +150,7 @@
     {
       "source": "https://vk.com/public194762632",
       "community": "«Средняя школа № 36» Саранск",
-      "latest_post_id": 5118,
+      "latest_post_id": 5121,
       "fetched": 20
     },
     {
@@ -180,7 +180,7 @@
     {
       "source": "https://vk.com/public144012777",
       "community": "Лицей №43, г. Саранск",
-      "latest_post_id": 6918,
+      "latest_post_id": 6932,
       "fetched": 20
     },
     {
@@ -293,8 +293,8 @@
     },
     {
       "source": "https://vk.com/public1571309",
-      "community": "Музей им.П.И.Ботина",
-      "latest_post_id": 26898,
+      "community": "МОУ СРЕДНЯЯ ШКОЛА  32 г.о.Саранск",
+      "latest_post_id": 26899,
       "fetched": 20
     },
     {
@@ -336,7 +336,7 @@
     {
       "source": "https://vk.com/club526150",
       "community": "МОУ «Школа № 30» г. Саранск Республика Мордовия",
-      "latest_post_id": 6812,
+      "latest_post_id": 6814,
       "fetched": 20
     },
     {
@@ -420,9 +420,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 54,
-  "mirrored_photos": 48,
-  "published_photos": 428,
+  "new_posts": 7,
+  "mirrored_photos": 5,
+  "published_photos": 433,
   "image_errors": [
     {
       "post_url": "https://vk.com/wall-215663353_5511",
