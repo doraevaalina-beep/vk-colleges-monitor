@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T17:52:19.381748Z",
+  "checked_at": "2026-12-05T00:51:04.248066Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -18,7 +18,7 @@
     {
       "source": "https://vk.com/club53727363",
       "community": "Саранский электромеханический колледж",
-      "latest_post_id": 10991,
+      "latest_post_id": 10994,
       "fetched": 20
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 81299,
+      "latest_post_id": 81304,
       "fetched": 20
     },
     {
@@ -89,8 +89,8 @@
     },
     {
       "source": "https://vk.com/public208110632",
-      "community": "СТСУиПТ",
-      "latest_post_id": 10061,
+      "community": "НИЦ Мониторинга и профилактики",
+      "latest_post_id": 10062,
       "fetched": 20
     },
     {
@@ -203,8 +203,8 @@
     },
     {
       "source": "https://vk.com/club166487726",
-      "community": "Российское общество «Знание»",
-      "latest_post_id": 7450,
+      "community": "Гимназия № 12 | Саранск",
+      "latest_post_id": 7457,
       "fetched": 20
     },
     {
@@ -222,7 +222,7 @@
     {
       "source": "https://vk.com/public195117146",
       "community": "МОУ \"Ялгинская СОШ\" корпус 2 г.о.Саранск",
-      "latest_post_id": 3989,
+      "latest_post_id": 3992,
       "fetched": 20
     },
     {
@@ -269,8 +269,8 @@
     },
     {
       "source": "https://vk.com/public171422852",
-      "community": "Российское общество «Знание»",
-      "latest_post_id": 6365,
+      "community": "МОУ \" Средняя школа  №18\" г. Саранск",
+      "latest_post_id": 6366,
       "fetched": 20
     },
     {
@@ -353,8 +353,8 @@
     },
     {
       "source": "https://vk.com/public195089396",
-      "community": "Российское общество «Знание»",
-      "latest_post_id": 7672,
+      "community": "Гимназия 29",
+      "latest_post_id": 7674,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 14,
-  "mirrored_photos": 14,
-  "published_photos": 483,
+  "new_posts": 7,
+  "mirrored_photos": 5,
+  "published_photos": 488,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
