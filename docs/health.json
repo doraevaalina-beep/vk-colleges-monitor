@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T00:51:04.248066Z",
+  "checked_at": "2026-12-05T08:56:20.878937Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -12,7 +12,7 @@
     {
       "source": "https://vk.com/sst_rm",
       "community": "Саранский строительный техникум",
-      "latest_post_id": 14781,
+      "latest_post_id": 14782,
       "fetched": 20
     },
     {
@@ -29,8 +29,8 @@
     },
     {
       "source": "https://vk.com/ipc_hgo_mlclass_fv_informatica",
-      "community": "Администрация Ичалковского муниципального района",
-      "latest_post_id": 6796,
+      "community": "МОБУ \"Рождественская СОШ\"",
+      "latest_post_id": 6797,
       "fetched": 20
     },
     {
@@ -41,8 +41,8 @@
     },
     {
       "source": "https://vk.com/zppk_official",
-      "community": "Зубово-Полянский педагогический колледж",
-      "latest_post_id": 4824,
+      "community": "Навигаторы детства ЗППК",
+      "latest_post_id": 4825,
       "fetched": 20
     },
     {
@@ -60,13 +60,13 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 81304,
+      "latest_post_id": 81346,
       "fetched": 20
     },
     {
       "source": "https://vk.com/gouspt",
       "community": "Саранский политехнический техникум",
-      "latest_post_id": 4044,
+      "latest_post_id": 4048,
       "fetched": 20
     },
     {
@@ -125,8 +125,8 @@
     },
     {
       "source": "https://vk.com/club34313558",
-      "community": "ГБПОУ РМ \"Краснослободский аграрный техникум\"",
-      "latest_post_id": 3242,
+      "community": "Новости Краснослободского района РМ",
+      "latest_post_id": 3243,
       "fetched": 20
     },
     {
@@ -138,7 +138,7 @@
     {
       "source": "https://vk.com/club59095536",
       "community": "МОУ \"Средняя школа №11\"",
-      "latest_post_id": 15578,
+      "latest_post_id": 15579,
       "fetched": 20
     },
     {
@@ -186,7 +186,7 @@
     {
       "source": "https://vk.com/club9874035",
       "community": "Лыжно-биатлонный комплекс. Федерация биатлона РМ",
-      "latest_post_id": 4662,
+      "latest_post_id": 4665,
       "fetched": 20
     },
     {
@@ -216,7 +216,7 @@
     {
       "source": "https://vk.com/public92009976",
       "community": "Гимназия №20",
-      "latest_post_id": 9821,
+      "latest_post_id": 9822,
       "fetched": 20
     },
     {
@@ -227,8 +227,8 @@
     },
     {
       "source": "https://vk.com/club351497",
-      "community": "Российское общество «Знание»",
-      "latest_post_id": 16110,
+      "community": "МОУ \"Лицей № 7\"",
+      "latest_post_id": 16114,
       "fetched": 20
     },
     {
@@ -251,14 +251,14 @@
     },
     {
       "source": "https://vk.com/public200835009",
-      "community": "Российское общество «Знание»",
-      "latest_post_id": 5457,
+      "community": "МОУ \"Лицей №4\" г.Саранск",
+      "latest_post_id": 5458,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club154276223",
       "community": "МОУ \"Луховский лицей\"",
-      "latest_post_id": 5421,
+      "latest_post_id": 5422,
       "fetched": 20
     },
     {
@@ -330,7 +330,7 @@
     {
       "source": "https://vk.com/public164250189",
       "community": "Школа №24| Саранск",
-      "latest_post_id": 5189,
+      "latest_post_id": 5190,
       "fetched": 20
     },
     {
@@ -372,7 +372,7 @@
     {
       "source": "https://vk.com/club153457218",
       "community": "Средняя школа №40 | Саранск",
-      "latest_post_id": 12248,
+      "latest_post_id": 12251,
       "fetched": 20
     },
     {
@@ -402,7 +402,7 @@
     {
       "source": "https://vk.com/club175038308",
       "community": "Школа №39 | Саранск",
-      "latest_post_id": 12039,
+      "latest_post_id": 12043,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 7,
-  "mirrored_photos": 5,
-  "published_photos": 488,
+  "new_posts": 20,
+  "mirrored_photos": 14,
+  "published_photos": 461,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
