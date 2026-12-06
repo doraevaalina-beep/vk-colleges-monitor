@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T16:33:34.620982Z",
+  "checked_at": "2026-12-06T19:22:52.575363Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -18,7 +18,7 @@
     {
       "source": "https://vk.com/club53727363",
       "community": "Саранский электромеханический колледж",
-      "latest_post_id": 10999,
+      "latest_post_id": 11001,
       "fetched": 20
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 81420,
+      "latest_post_id": 81443,
       "fetched": 20
     },
     {
@@ -270,7 +270,7 @@
     {
       "source": "https://vk.com/public171422852",
       "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6368,
+      "latest_post_id": 6370,
       "fetched": 20
     },
     {
@@ -384,7 +384,7 @@
     {
       "source": "https://vk.com/club48794793",
       "community": "Средняя общеобразовательная школа №1 г.о.Саранск",
-      "latest_post_id": 4825,
+      "latest_post_id": 4828,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 8,
-  "mirrored_photos": 8,
-  "published_photos": 271,
+  "new_posts": 5,
+  "mirrored_photos": 3,
+  "published_photos": 274,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
