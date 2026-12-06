@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T19:22:52.575363Z",
+  "checked_at": "2026-12-06T22:53:39.959047Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -204,7 +204,7 @@
     {
       "source": "https://vk.com/club166487726",
       "community": "Гимназия № 12 | Саранск",
-      "latest_post_id": 7458,
+      "latest_post_id": 7461,
       "fetched": 20
     },
     {
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15406,
+      "latest_post_id": 15419,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 5,
-  "mirrored_photos": 3,
-  "published_photos": 274,
+  "new_posts": 10,
+  "mirrored_photos": 9,
+  "published_photos": 283,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
