@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-05T23:58:03.486883Z",
+  "checked_at": "2026-12-06T07:10:00.763464Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -18,7 +18,7 @@
     {
       "source": "https://vk.com/club53727363",
       "community": "Саранский электромеханический колледж",
-      "latest_post_id": 10994,
+      "latest_post_id": 10996,
       "fetched": 20
     },
     {
@@ -77,8 +77,8 @@
     },
     {
       "source": "https://vk.com/stppp_professionalitet",
-      "community": "Саранский техникум пищевой промышленности",
-      "latest_post_id": 5027,
+      "community": "Медиацентр СТППП «Фокус13»",
+      "latest_post_id": 5029,
       "fetched": 20
     },
     {
@@ -144,7 +144,7 @@
     {
       "source": "https://vk.com/club148125790",
       "community": "38tv - Новости",
-      "latest_post_id": 10162,
+      "latest_post_id": 10163,
       "fetched": 20
     },
     {
@@ -180,7 +180,7 @@
     {
       "source": "https://vk.com/public144012777",
       "community": "Лицей №43, г. Саранск",
-      "latest_post_id": 6951,
+      "latest_post_id": 6953,
       "fetched": 20
     },
     {
@@ -210,7 +210,7 @@
     {
       "source": "https://vk.com/club819936",
       "community": "МОУ \"Гимназия № 23\" г. о. Саранск",
-      "latest_post_id": 11589,
+      "latest_post_id": 11592,
       "fetched": 20
     },
     {
@@ -228,7 +228,7 @@
     {
       "source": "https://vk.com/club351497",
       "community": "МОУ \"Лицей № 7\"",
-      "latest_post_id": 16116,
+      "latest_post_id": 16118,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 0,
-  "mirrored_photos": 1,
-  "published_photos": 415,
+  "new_posts": 7,
+  "mirrored_photos": 6,
+  "published_photos": 358,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
