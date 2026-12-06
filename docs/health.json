@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T15:02:51.786503Z",
+  "checked_at": "2026-12-06T16:33:34.620982Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -12,7 +12,7 @@
     {
       "source": "https://vk.com/sst_rm",
       "community": "Саранский строительный техникум",
-      "latest_post_id": 14785,
+      "latest_post_id": 14809,
       "fetched": 20
     },
     {
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15403,
+      "latest_post_id": 15406,
       "fetched": 20
     },
     {
@@ -306,7 +306,7 @@
     {
       "source": "https://vk.com/public215663353",
       "community": "МОУ \"Средняя школа №5\" Саранск",
-      "latest_post_id": 5565,
+      "latest_post_id": 5569,
       "fetched": 20
     },
     {
@@ -372,7 +372,7 @@
     {
       "source": "https://vk.com/club153457218",
       "community": "Средняя школа №40 | Саранск",
-      "latest_post_id": 12256,
+      "latest_post_id": 12258,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 30,
-  "mirrored_photos": 22,
-  "published_photos": 380,
+  "new_posts": 8,
+  "mirrored_photos": 8,
+  "published_photos": 271,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
