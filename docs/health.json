@@ -1,54 +1,54 @@
 {
-  "checked_at": "2026-12-07T04:09:26.413277Z",
+  "checked_at": "2026-12-07T16:03:28.058877Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
     {
       "source": "https://vk.com/samtrm",
       "community": "ГАПОУ РМ \"Саранский автомеханический техникум\"",
-      "latest_post_id": 12352,
+      "latest_post_id": 12364,
       "fetched": 20
     },
     {
       "source": "https://vk.com/sst_rm",
       "community": "Саранский строительный техникум",
-      "latest_post_id": 14809,
+      "latest_post_id": 14810,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club53727363",
       "community": "Саранский электромеханический колледж",
-      "latest_post_id": 11001,
+      "latest_post_id": 11005,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club181850079",
       "community": "ГБПОУ РМ \"Ардатовский аграрный техникум\"",
-      "latest_post_id": 4776,
+      "latest_post_id": 4779,
       "fetched": 20
     },
     {
       "source": "https://vk.com/ipc_hgo_mlclass_fv_informatica",
       "community": "Ичалковский педагогический колледж",
-      "latest_post_id": 6800,
+      "latest_post_id": 6802,
       "fetched": 20
     },
     {
       "source": "https://vk.com/rjpt_baikuzova",
       "community": "ГБПОУ РМ  \"РТЖГТ им. А.П. Байкузова\"",
-      "latest_post_id": 2451,
+      "latest_post_id": 2453,
       "fetched": 20
     },
     {
       "source": "https://vk.com/zppk_official",
-      "community": "Навигаторы детства ЗППК",
-      "latest_post_id": 4825,
+      "community": "Зубово-Полянский педагогический колледж",
+      "latest_post_id": 4826,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public80925441",
       "community": "Атяшевский аграрный техникум",
-      "latest_post_id": 1772,
+      "latest_post_id": 1774,
       "fetched": 20
     },
     {
@@ -60,19 +60,19 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 81443,
+      "latest_post_id": 81463,
       "fetched": 20
     },
     {
       "source": "https://vk.com/gouspt",
       "community": "Саранский политехнический техникум",
-      "latest_post_id": 4049,
+      "latest_post_id": 4054,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public198480547",
       "community": "Инсарский аграрный техникум",
-      "latest_post_id": 2184,
+      "latest_post_id": 2186,
       "fetched": 20
     },
     {
@@ -84,7 +84,7 @@
     {
       "source": "https://vk.com/club182790665",
       "community": "ГБПОУ РМ \"Зубово-Полянский аграрный техникум\"",
-      "latest_post_id": 2817,
+      "latest_post_id": 2830,
       "fetched": 20
     },
     {
@@ -96,13 +96,13 @@
     {
       "source": "https://vk.com/club7503608",
       "community": "ГБПОУ РМ \"Кемлянский аграрный колледж\"",
-      "latest_post_id": 4657,
+      "latest_post_id": 4658,
       "fetched": 20
     },
     {
       "source": "https://vk.com/tkmmp",
       "community": "ГБПОУ РМ \"ТКММП им. Ю.В. Тутукова\"",
-      "latest_post_id": 177649,
+      "latest_post_id": 177707,
       "fetched": 20
     },
     {
@@ -120,67 +120,67 @@
     {
       "source": "https://vk.com/kaskrm",
       "community": "Ковылкинский аграрно-строительный колледж",
-      "latest_post_id": 26352,
+      "latest_post_id": 26426,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club34313558",
-      "community": "Новости Краснослободского района РМ",
-      "latest_post_id": 3244,
+      "community": "ГБПОУ РМ \"Краснослободский аграрный техникум\"",
+      "latest_post_id": 3248,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public207172998",
       "community": "#ПрямойЭфир «МОУ Озерная ООШ»",
-      "latest_post_id": 3232,
+      "latest_post_id": 3233,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club59095536",
       "community": "МОУ \"Средняя школа №11\"",
-      "latest_post_id": 15585,
+      "latest_post_id": 15592,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club148125790",
       "community": "38tv - Новости",
-      "latest_post_id": 10163,
+      "latest_post_id": 10175,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public194762632",
-      "community": "10 канал",
-      "latest_post_id": 5131,
+      "community": "«Средняя школа № 36» Саранск",
+      "latest_post_id": 5136,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public166423723",
       "community": "МОУ \"Средняя школа № 41\"",
-      "latest_post_id": 3072,
+      "latest_post_id": 3074,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club129703276",
       "community": "Средняя школа №35 | Саранск",
-      "latest_post_id": 11877,
+      "latest_post_id": 11882,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club103710305",
       "community": "МОУ \" Средняя школа №27\" г.о. Саранск",
-      "latest_post_id": 4457,
+      "latest_post_id": 4467,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public216577930",
       "community": "Гимназия №19 | г. Саранск",
-      "latest_post_id": 3589,
+      "latest_post_id": 3590,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public144012777",
       "community": "Лицей №43, г. Саранск",
-      "latest_post_id": 6953,
+      "latest_post_id": 6973,
       "fetched": 20
     },
     {
@@ -192,7 +192,7 @@
     {
       "source": "https://vk.com/club174792280",
       "community": "МАОУ \"СОШ №10\"",
-      "latest_post_id": 8626,
+      "latest_post_id": 8630,
       "fetched": 20
     },
     {
@@ -204,13 +204,13 @@
     {
       "source": "https://vk.com/club166487726",
       "community": "Гимназия № 12 | Саранск",
-      "latest_post_id": 7461,
+      "latest_post_id": 7478,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club819936",
       "community": "МОУ \"Гимназия № 23\" г. о. Саранск",
-      "latest_post_id": 11592,
+      "latest_post_id": 11604,
       "fetched": 20
     },
     {
@@ -222,79 +222,79 @@
     {
       "source": "https://vk.com/public195117146",
       "community": "МОУ \"Ялгинская СОШ\" корпус 2 г.о.Саранск",
-      "latest_post_id": 3992,
+      "latest_post_id": 3995,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club351497",
       "community": "МОУ \"Лицей № 7\"",
-      "latest_post_id": 16119,
+      "latest_post_id": 16123,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club154501666",
       "community": "МОУ \"Лицей №25\"",
-      "latest_post_id": 2272,
+      "latest_post_id": 2274,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15419,
+      "latest_post_id": 15425,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public215664590",
       "community": "МОУ \"Лицей №31\"",
-      "latest_post_id": 1923,
+      "latest_post_id": 1928,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public200835009",
       "community": "МОУ \"Лицей №4\" г.Саранск",
-      "latest_post_id": 5459,
+      "latest_post_id": 5462,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club154276223",
       "community": "МОУ \"Луховский лицей\"",
-      "latest_post_id": 5423,
+      "latest_post_id": 5424,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club146418854",
       "community": "МОУ \"Ялгинская СОШ\" корпус 3 г. Саранск",
-      "latest_post_id": 1817,
+      "latest_post_id": 1818,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public171422852",
       "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6370,
+      "latest_post_id": 6376,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public92799833",
       "community": "МОУ \"Средняя школа №33\"",
-      "latest_post_id": 7875,
+      "latest_post_id": 7879,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club166449275",
       "community": "Школа №9 | г.Саранск",
-      "latest_post_id": 8652,
+      "latest_post_id": 8655,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public129692291",
-      "community": "Поисковый отряд \"Память\" им. М.П. Девятаева",
-      "latest_post_id": 8962,
+      "community": "МОУ \"Средняя общеобразовательная школа №28\"",
+      "latest_post_id": 8967,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public1571309",
-      "community": "Музей им.П.И.Ботина",
-      "latest_post_id": 26943,
+      "community": "МОУ СРЕДНЯЯ ШКОЛА  32 г.о.Саранск",
+      "latest_post_id": 26952,
       "fetched": 20
     },
     {
@@ -306,109 +306,109 @@
     {
       "source": "https://vk.com/public215663353",
       "community": "МОУ \"Средняя школа №5\" Саранск",
-      "latest_post_id": 5569,
+      "latest_post_id": 5584,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public215673429",
       "community": "МОУ \"Средняя школа №8\" гор. Саранск",
-      "latest_post_id": 4349,
+      "latest_post_id": 4352,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public153117774",
       "community": "ЦО \"Тавла\" - СОШ №17 им. З.В. Ермольевой",
-      "latest_post_id": 42797,
+      "latest_post_id": 42823,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public171854359",
       "community": "МОУ «СОШ №22»",
-      "latest_post_id": 9083,
+      "latest_post_id": 9089,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public164250189",
       "community": "Школа №24| Саранск",
-      "latest_post_id": 5191,
+      "latest_post_id": 5193,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club526150",
       "community": "МОУ «Школа № 30» г. Саранск Республика Мордовия",
-      "latest_post_id": 6836,
+      "latest_post_id": 6839,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public142331459",
       "community": "МОУ «Ялгинская СОШ» корпус 1 | Саранск",
-      "latest_post_id": 7540,
+      "latest_post_id": 7547,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club186187361",
       "community": "МОУ СОШ №2 им.Героя Советского Союза П.И.Орлова",
-      "latest_post_id": 5905,
+      "latest_post_id": 5908,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public195089396",
       "community": "Гимназия 29",
-      "latest_post_id": 7676,
+      "latest_post_id": 7682,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club206918978",
       "community": "Николаевская школа | Саранск",
-      "latest_post_id": 8542,
+      "latest_post_id": 8544,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club95243821",
       "community": "Мордва ZAнаших!",
-      "latest_post_id": 11648,
+      "latest_post_id": 11649,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club153457218",
       "community": "Средняя школа №40 | Саранск",
-      "latest_post_id": 12258,
+      "latest_post_id": 12262,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club184938297",
       "community": "Средняя общеобразовательная школа № 16",
-      "latest_post_id": 3402,
+      "latest_post_id": 3405,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club48794793",
       "community": "Средняя общеобразовательная школа №1 г.о.Саранск",
-      "latest_post_id": 4828,
+      "latest_post_id": 4832,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club153679543",
       "community": "СОШ №2 им. Героя Советского Союза П.И.Орлова к.2",
-      "latest_post_id": 5298,
+      "latest_post_id": 5300,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club173709175",
       "community": "Школа №3 | Саранск",
-      "latest_post_id": 2979,
+      "latest_post_id": 2980,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club175038308",
       "community": "Школа №39 | Саранск",
-      "latest_post_id": 12050,
+      "latest_post_id": 12063,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club205421801",
       "community": "Саранский медицинский колледж",
-      "latest_post_id": 5177,
+      "latest_post_id": 5179,
       "fetched": 20
     }
   ],
@@ -426,10 +426,21 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 2,
-  "mirrored_photos": 2,
-  "published_photos": 285,
-  "image_errors": [],
+  "new_posts": 175,
+  "mirrored_photos": 126,
+  "published_photos": 269,
+  "image_errors": [
+    {
+      "post_url": "https://vk.com/wall-213660027_177698",
+      "photo_url": "https://sun9-55.userapi.com/s/v1/ig2/f674Q7Hgv3c_5xNq7k7g9jDd2aAaLlOWyZnxBailPZ5gdyKSi43RgzciJxLlZg0CsFjm9Z_hRoM1hZG1CyhmiI90.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&from=bu&cs=1280x0",
+      "error": "404 Client Error: Not Found for url: https://sun9-55.userapi.com/s/v1/ig2/f674Q7Hgv3c_5xNq7k7g9jDd2aAaLlOWyZnxBailPZ5gdyKSi43RgzciJxLlZg0CsFjm9Z_hRoM1hZG1CyhmiI90.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&"
+    },
+    {
+      "post_url": "https://vk.com/wall-129705914_15422",
+      "photo_url": "https://sun9-47.userapi.com/s/v1/ig2/-iJRaDYu1obIAnb1acKE3OZok78Lq6BkAAVDZPKpnush0APneW-JCCxycxdgxlXQHk8XJQhGhZrq-G--I7nqq5g9gBS5IQ.jpg?quality=95&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x721,1440x811,1920x1081&from=bu&cs=1280x0",
+      "error": "404 Client Error: Not Found for url: https://sun9-47.userapi.com/s/v1/ig2/-iJRaDYu1obIAnb1acKE3OZok78Lq6BkAAVDZPKpnush0APneW-JCCxycxdgxlXQHk8XJQhGhZrq-G--I7nqq5g9gBS5IQ.jpg?quality=95&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x721,1440x811,1920x1"
+    }
+  ],
   "built_visuals": 0,
   "built_visual_files": [],
   "reused_visuals": 0,
