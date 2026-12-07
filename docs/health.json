@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T16:03:28.058877Z",
+  "checked_at": "2026-12-07T17:17:25.805117Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -24,7 +24,7 @@
     {
       "source": "https://vk.com/club181850079",
       "community": "ГБПОУ РМ \"Ардатовский аграрный техникум\"",
-      "latest_post_id": 4779,
+      "latest_post_id": 4780,
       "fetched": 20
     },
     {
@@ -108,7 +108,7 @@
     {
       "source": "https://vk.com/official_page_sgpek",
       "community": "ГБПОУ РМ \"СГПЭК\"",
-      "latest_post_id": 11351,
+      "latest_post_id": 11358,
       "fetched": 20
     },
     {
@@ -132,7 +132,7 @@
     {
       "source": "https://vk.com/public207172998",
       "community": "#ПрямойЭфир «МОУ Озерная ООШ»",
-      "latest_post_id": 3233,
+      "latest_post_id": 3234,
       "fetched": 20
     },
     {
@@ -180,7 +180,7 @@
     {
       "source": "https://vk.com/public144012777",
       "community": "Лицей №43, г. Саранск",
-      "latest_post_id": 6973,
+      "latest_post_id": 6974,
       "fetched": 20
     },
     {
@@ -282,7 +282,7 @@
     {
       "source": "https://vk.com/club166449275",
       "community": "Школа №9 | г.Саранск",
-      "latest_post_id": 8655,
+      "latest_post_id": 8656,
       "fetched": 20
     },
     {
@@ -318,7 +318,7 @@
     {
       "source": "https://vk.com/public153117774",
       "community": "ЦО \"Тавла\" - СОШ №17 им. З.В. Ермольевой",
-      "latest_post_id": 42823,
+      "latest_post_id": 42854,
       "fetched": 20
     },
     {
@@ -426,21 +426,10 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 175,
-  "mirrored_photos": 126,
-  "published_photos": 269,
-  "image_errors": [
-    {
-      "post_url": "https://vk.com/wall-213660027_177698",
-      "photo_url": "https://sun9-55.userapi.com/s/v1/ig2/f674Q7Hgv3c_5xNq7k7g9jDd2aAaLlOWyZnxBailPZ5gdyKSi43RgzciJxLlZg0CsFjm9Z_hRoM1hZG1CyhmiI90.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&from=bu&cs=1280x0",
-      "error": "404 Client Error: Not Found for url: https://sun9-55.userapi.com/s/v1/ig2/f674Q7Hgv3c_5xNq7k7g9jDd2aAaLlOWyZnxBailPZ5gdyKSi43RgzciJxLlZg0CsFjm9Z_hRoM1hZG1CyhmiI90.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&"
-    },
-    {
-      "post_url": "https://vk.com/wall-129705914_15422",
-      "photo_url": "https://sun9-47.userapi.com/s/v1/ig2/-iJRaDYu1obIAnb1acKE3OZok78Lq6BkAAVDZPKpnush0APneW-JCCxycxdgxlXQHk8XJQhGhZrq-G--I7nqq5g9gBS5IQ.jpg?quality=95&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x721,1440x811,1920x1081&from=bu&cs=1280x0",
-      "error": "404 Client Error: Not Found for url: https://sun9-47.userapi.com/s/v1/ig2/-iJRaDYu1obIAnb1acKE3OZok78Lq6BkAAVDZPKpnush0APneW-JCCxycxdgxlXQHk8XJQhGhZrq-G--I7nqq5g9gBS5IQ.jpg?quality=95&as=32x18,48x27,72x41,108x61,160x90,240x135,360x203,480x270,540x304,640x360,720x405,1080x608,1280x721,1440x811,1920x1"
-    }
-  ],
+  "new_posts": 7,
+  "mirrored_photos": 7,
+  "published_photos": 239,
+  "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
   "reused_visuals": 0,
