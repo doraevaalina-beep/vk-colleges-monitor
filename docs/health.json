@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T16:01:48.961712Z",
+  "checked_at": "2026-12-08T16:30:28.648642Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -78,7 +78,7 @@
     {
       "source": "https://vk.com/stppp_professionalitet",
       "community": "Саранский техникум пищевой промышленности",
-      "latest_post_id": 5031,
+      "latest_post_id": 5032,
       "fetched": 20
     },
     {
@@ -96,7 +96,7 @@
     {
       "source": "https://vk.com/club7503608",
       "community": "ГБПОУ РМ \"Кемлянский аграрный колледж\"",
-      "latest_post_id": 4660,
+      "latest_post_id": 4661,
       "fetched": 20
     },
     {
@@ -426,16 +426,10 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 136,
-  "mirrored_photos": 111,
-  "published_photos": 334,
-  "image_errors": [
-    {
-      "post_url": "https://vk.com/wall-9874035_4667",
-      "photo_url": "https://sun9-61.userapi.com/s/v1/ig2/0r9tMpQgqowPLJm70SBwV7uIJV-ktx04wAWu16_QC1YnZcN1GU2WHN_4iOwVqYxyoptMMypb00SF3tk3mIIz4MOc.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2000x2000&from=bu&cs=1280x0",
-      "error": "404 Client Error: Not Found for url: https://sun9-61.userapi.com/s/v1/ig2/0r9tMpQgqowPLJm70SBwV7uIJV-ktx04wAWu16_QC1YnZcN1GU2WHN_4iOwVqYxyoptMMypb00SF3tk3mIIz4MOc.jpg?quality=95&as=32x32,48x48,72x72,108x108,160x160,240x240,360x360,480x480,540x540,640x640,720x720,1080x1080,1280x1280,1440x1440,2000x20"
-    }
-  ],
+  "new_posts": 2,
+  "mirrored_photos": 2,
+  "published_photos": 336,
+  "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
   "reused_visuals": 0,
