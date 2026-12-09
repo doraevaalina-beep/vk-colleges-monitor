@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T16:30:28.648642Z",
+  "checked_at": "2026-12-09T02:03:33.809899Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -12,7 +12,7 @@
     {
       "source": "https://vk.com/sst_rm",
       "community": "Саранский строительный техникум",
-      "latest_post_id": 14821,
+      "latest_post_id": 14829,
       "fetched": 20
     },
     {
@@ -78,7 +78,7 @@
     {
       "source": "https://vk.com/stppp_professionalitet",
       "community": "Саранский техникум пищевой промышленности",
-      "latest_post_id": 5032,
+      "latest_post_id": 5034,
       "fetched": 20
     },
     {
@@ -89,8 +89,8 @@
     },
     {
       "source": "https://vk.com/public208110632",
-      "community": "СТСУиПТ",
-      "latest_post_id": 10072,
+      "community": "НИЦ Мониторинга и профилактики",
+      "latest_post_id": 10075,
       "fetched": 20
     },
     {
@@ -108,7 +108,7 @@
     {
       "source": "https://vk.com/official_page_sgpek",
       "community": "ГБПОУ РМ \"СГПЭК\"",
-      "latest_post_id": 11371,
+      "latest_post_id": 11373,
       "fetched": 20
     },
     {
@@ -150,7 +150,7 @@
     {
       "source": "https://vk.com/public194762632",
       "community": "«Средняя школа № 36» Саранск",
-      "latest_post_id": 5155,
+      "latest_post_id": 5159,
       "fetched": 20
     },
     {
@@ -167,7 +167,7 @@
     },
     {
       "source": "https://vk.com/club103710305",
-      "community": "МОУ \" Средняя школа №27\" г.о. Саранск",
+      "community": "МОУ «Средняя школа №27» г.о. Саранск",
       "latest_post_id": 4471,
       "fetched": 20
     },
@@ -239,8 +239,8 @@
     },
     {
       "source": "https://vk.com/club129705914",
-      "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15432,
+      "community": "10 канал",
+      "latest_post_id": 15440,
       "fetched": 20
     },
     {
@@ -287,8 +287,8 @@
     },
     {
       "source": "https://vk.com/public129692291",
-      "community": "МОУ \"Средняя общеобразовательная школа №28\"",
-      "latest_post_id": 8968,
+      "community": "Поисковый отряд \"Память\" им. М.П. Девятаева",
+      "latest_post_id": 8969,
       "fetched": 20
     },
     {
@@ -300,7 +300,7 @@
     {
       "source": "https://vk.com/public203691909",
       "community": "МОУ \"Средняя школа №37\"",
-      "latest_post_id": 5789,
+      "latest_post_id": 5792,
       "fetched": 20
     },
     {
@@ -312,13 +312,13 @@
     {
       "source": "https://vk.com/public215673429",
       "community": "МОУ \"Средняя школа №8\" гор. Саранск",
-      "latest_post_id": 4354,
+      "latest_post_id": 4355,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public153117774",
       "community": "ЦО \"Тавла\" - СОШ №17 им. З.В. Ермольевой",
-      "latest_post_id": 42916,
+      "latest_post_id": 42934,
       "fetched": 20
     },
     {
@@ -372,7 +372,7 @@
     {
       "source": "https://vk.com/club153457218",
       "community": "Средняя школа №40 | Саранск",
-      "latest_post_id": 12267,
+      "latest_post_id": 12268,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 2,
-  "mirrored_photos": 2,
-  "published_photos": 336,
+  "new_posts": 17,
+  "mirrored_photos": 14,
+  "published_photos": 324,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
