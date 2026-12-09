@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T10:14:56.714883Z",
+  "checked_at": "2026-12-09T10:21:06.288052Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15454,
+      "latest_post_id": 15459,
       "fetched": 20
     },
     {
@@ -426,16 +426,10 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 86,
-  "mirrored_photos": 73,
+  "new_posts": 1,
+  "mirrored_photos": 1,
   "published_photos": 391,
-  "image_errors": [
-    {
-      "post_url": "https://vk.com/wall-187845508_81691",
-      "photo_url": "https://sun9-52.userapi.com/s/v1/ig2/nGK73R-dskQ4wAMW2fh1NgnbmIcovlnpTAO2o_5IU2MAKuxah2-aJNxGgLolqe1EA4hKiwGAvmac2yBcjvQucqenFOZAgA.jpg?quality=95&crop=0,0,1788,1238&as=32x22,48x33,72x50,108x75,160x111,240x166,360x249,480x332,540x374,640x443,720x499,1080x748,1280x886,1440x997,1788x1238&from=bu&cs=1280x0",
-      "error": "404 Client Error: Not Found for url: https://sun9-52.userapi.com/s/v1/ig2/nGK73R-dskQ4wAMW2fh1NgnbmIcovlnpTAO2o_5IU2MAKuxah2-aJNxGgLolqe1EA4hKiwGAvmac2yBcjvQucqenFOZAgA.jpg?quality=95&crop=0,0,1788,1238&as=32x22,48x33,72x50,108x75,160x111,240x166,360x249,480x332,540x374,640x443,720x499,1080x748,1280"
-    }
-  ],
+  "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
   "reused_visuals": 0,
