@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T10:35:32.559476Z",
+  "checked_at": "2026-12-11T11:06:26.921210Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 81850,
+      "latest_post_id": 81860,
       "fetched": 20
     },
     {
@@ -120,13 +120,13 @@
     {
       "source": "https://vk.com/kaskrm",
       "community": "Ковылкинский аграрно-строительный колледж",
-      "latest_post_id": 27116,
+      "latest_post_id": 27428,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club34313558",
       "community": "ГБПОУ РМ \"Краснослободский аграрный техникум\"",
-      "latest_post_id": 3254,
+      "latest_post_id": 3258,
       "fetched": 20
     },
     {
@@ -144,13 +144,13 @@
     {
       "source": "https://vk.com/club148125790",
       "community": "38tv - Новости",
-      "latest_post_id": 10193,
+      "latest_post_id": 10194,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public194762632",
       "community": "«Средняя школа № 36» Саранск",
-      "latest_post_id": 5168,
+      "latest_post_id": 5170,
       "fetched": 20
     },
     {
@@ -324,7 +324,7 @@
     {
       "source": "https://vk.com/public171854359",
       "community": "МОУ «СОШ №22»",
-      "latest_post_id": 9108,
+      "latest_post_id": 9117,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 60,
-  "mirrored_photos": 51,
-  "published_photos": 538,
+  "new_posts": 7,
+  "mirrored_photos": 6,
+  "published_photos": 544,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
