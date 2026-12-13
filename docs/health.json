@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-12T19:30:08.876911Z",
+  "checked_at": "2026-12-13T08:07:26.369632Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
     {
       "source": "https://vk.com/samtrm",
       "community": "ГАПОУ РМ \"Саранский автомеханический техникум\"",
-      "latest_post_id": 12402,
+      "latest_post_id": 12412,
       "fetched": 20
     },
     {
@@ -24,7 +24,7 @@
     {
       "source": "https://vk.com/club181850079",
       "community": "ГБПОУ РМ \"Ардатовский аграрный техникум\"",
-      "latest_post_id": 4801,
+      "latest_post_id": 4802,
       "fetched": 20
     },
     {
@@ -168,7 +168,7 @@
     {
       "source": "https://vk.com/club103710305",
       "community": "МОУ «Средняя школа №27» г.о. Саранск",
-      "latest_post_id": 4513,
+      "latest_post_id": 4516,
       "fetched": 20
     },
     {
@@ -192,7 +192,7 @@
     {
       "source": "https://vk.com/club174792280",
       "community": "МАОУ \"СОШ №10\"",
-      "latest_post_id": 8649,
+      "latest_post_id": 8650,
       "fetched": 20
     },
     {
@@ -306,7 +306,7 @@
     {
       "source": "https://vk.com/public215663353",
       "community": "МОУ \"Средняя школа №5\" Саранск",
-      "latest_post_id": 5627,
+      "latest_post_id": 5630,
       "fetched": 20
     },
     {
@@ -402,7 +402,7 @@
     {
       "source": "https://vk.com/club175038308",
       "community": "Школа №39 | Саранск",
-      "latest_post_id": 12132,
+      "latest_post_id": 12133,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 97,
-  "mirrored_photos": 53,
-  "published_photos": 394,
+  "new_posts": 16,
+  "mirrored_photos": 14,
+  "published_photos": 329,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
