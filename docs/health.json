@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T11:14:29.761110Z",
+  "checked_at": "2026-12-13T23:43:33.943279Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -12,13 +12,13 @@
     {
       "source": "https://vk.com/sst_rm",
       "community": "Саранский строительный техникум",
-      "latest_post_id": 14912,
+      "latest_post_id": 14930,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club53727363",
-      "community": "Саранский электромеханический колледж",
-      "latest_post_id": 11035,
+      "community": "СЭМК | Студенческий совет",
+      "latest_post_id": 11037,
       "fetched": 20
     },
     {
@@ -48,7 +48,7 @@
     {
       "source": "https://vk.com/public80925441",
       "community": "Атяшевский аграрный техникум",
-      "latest_post_id": 1790,
+      "latest_post_id": 1791,
       "fetched": 20
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 82046,
+      "latest_post_id": 82088,
       "fetched": 20
     },
     {
@@ -144,7 +144,7 @@
     {
       "source": "https://vk.com/club148125790",
       "community": "38tv - Новости",
-      "latest_post_id": 10200,
+      "latest_post_id": 10204,
       "fetched": 20
     },
     {
@@ -186,7 +186,7 @@
     {
       "source": "https://vk.com/club9874035",
       "community": "Лыжно-биатлонный комплекс. Федерация биатлона РМ",
-      "latest_post_id": 4671,
+      "latest_post_id": 4672,
       "fetched": 20
     },
     {
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15542,
+      "latest_post_id": 15548,
       "fetched": 20
     },
     {
@@ -270,7 +270,7 @@
     {
       "source": "https://vk.com/public171422852",
       "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6413,
+      "latest_post_id": 6414,
       "fetched": 20
     },
     {
@@ -300,7 +300,7 @@
     {
       "source": "https://vk.com/public203691909",
       "community": "МОУ \"Средняя школа №37\"",
-      "latest_post_id": 5812,
+      "latest_post_id": 5813,
       "fetched": 20
     },
     {
@@ -318,7 +318,7 @@
     {
       "source": "https://vk.com/public153117774",
       "community": "ЦО \"Тавла\" - СОШ №17 им. З.В. Ермольевой",
-      "latest_post_id": 43057,
+      "latest_post_id": 43068,
       "fetched": 20
     },
     {
@@ -335,8 +335,8 @@
     },
     {
       "source": "https://vk.com/club526150",
-      "community": "МОУ «Школа № 30» г. Саранск Республика Мордовия",
-      "latest_post_id": 6861,
+      "community": "Движение Первых | Мордовия",
+      "latest_post_id": 6862,
       "fetched": 20
     },
     {
@@ -372,7 +372,7 @@
     {
       "source": "https://vk.com/club153457218",
       "community": "Средняя школа №40 | Саранск",
-      "latest_post_id": 12338,
+      "latest_post_id": 12343,
       "fetched": 20
     },
     {
@@ -384,13 +384,13 @@
     {
       "source": "https://vk.com/club48794793",
       "community": "Средняя общеобразовательная школа №1 г.о.Саранск",
-      "latest_post_id": 4847,
+      "latest_post_id": 4849,
       "fetched": 20
     },
     {
       "source": "https://vk.com/club153679543",
       "community": "СОШ №2 им. Героя Советского Союза П.И.Орлова к.2",
-      "latest_post_id": 5308,
+      "latest_post_id": 5314,
       "fetched": 20
     },
     {
@@ -402,7 +402,7 @@
     {
       "source": "https://vk.com/club175038308",
       "community": "Школа №39 | Саранск",
-      "latest_post_id": 12134,
+      "latest_post_id": 12135,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 42,
-  "mirrored_photos": 8,
-  "published_photos": 337,
+  "new_posts": 28,
+  "mirrored_photos": 21,
+  "published_photos": 232,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
