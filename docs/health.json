@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T16:51:58.089690Z",
+  "checked_at": "2026-12-17T21:05:16.726773Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -24,7 +24,7 @@
     {
       "source": "https://vk.com/club181850079",
       "community": "ГБПОУ РМ \"Ардатовский аграрный техникум\"",
-      "latest_post_id": 4810,
+      "latest_post_id": 4812,
       "fetched": 20
     },
     {
@@ -78,7 +78,7 @@
     {
       "source": "https://vk.com/stppp_professionalitet",
       "community": "Саранский техникум пищевой промышленности",
-      "latest_post_id": 5076,
+      "latest_post_id": 5087,
       "fetched": 20
     },
     {
@@ -120,7 +120,7 @@
     {
       "source": "https://vk.com/kaskrm",
       "community": "Ковылкинский аграрно-строительный колледж",
-      "latest_post_id": 29045,
+      "latest_post_id": 29386,
       "fetched": 20
     },
     {
@@ -156,7 +156,7 @@
     {
       "source": "https://vk.com/public166423723",
       "community": "МОУ \"Средняя школа № 41\"",
-      "latest_post_id": 3089,
+      "latest_post_id": 3092,
       "fetched": 20
     },
     {
@@ -174,7 +174,7 @@
     {
       "source": "https://vk.com/public216577930",
       "community": "Гимназия №19 | г. Саранск",
-      "latest_post_id": 3621,
+      "latest_post_id": 3622,
       "fetched": 20
     },
     {
@@ -204,7 +204,7 @@
     {
       "source": "https://vk.com/club166487726",
       "community": "Гимназия № 12 | Саранск",
-      "latest_post_id": 7520,
+      "latest_post_id": 7525,
       "fetched": 20
     },
     {
@@ -222,7 +222,7 @@
     {
       "source": "https://vk.com/public195117146",
       "community": "МОУ \"Ялгинская СОШ\" корпус 2 г.о.Саранск",
-      "latest_post_id": 4033,
+      "latest_post_id": 4036,
       "fetched": 20
     },
     {
@@ -293,8 +293,8 @@
     },
     {
       "source": "https://vk.com/public1571309",
-      "community": "МОУ СРЕДНЯЯ ШКОЛА  32 г.о.Саранск",
-      "latest_post_id": 27037,
+      "community": "Музей им.П.И.Ботина",
+      "latest_post_id": 27041,
       "fetched": 20
     },
     {
@@ -342,7 +342,7 @@
     {
       "source": "https://vk.com/public142331459",
       "community": "МОУ \"Ялгинская средняя общеобразовательня школа\"",
-      "latest_post_id": 7586,
+      "latest_post_id": 7587,
       "fetched": 20
     },
     {
@@ -372,7 +372,7 @@
     {
       "source": "https://vk.com/club153457218",
       "community": "Средняя школа №40 | Саранск",
-      "latest_post_id": 12367,
+      "latest_post_id": 12369,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 51,
-  "mirrored_photos": 47,
-  "published_photos": 355,
+  "new_posts": 14,
+  "mirrored_photos": 12,
+  "published_photos": 367,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
