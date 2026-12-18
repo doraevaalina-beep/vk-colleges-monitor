@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T17:50:56.421761Z",
+  "checked_at": "2026-12-18T19:42:05.155208Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -12,7 +12,7 @@
     {
       "source": "https://vk.com/sst_rm",
       "community": "Саранский строительный техникум",
-      "latest_post_id": 14991,
+      "latest_post_id": 15000,
       "fetched": 20
     },
     {
@@ -24,7 +24,7 @@
     {
       "source": "https://vk.com/club181850079",
       "community": "ГБПОУ РМ \"Ардатовский аграрный техникум\"",
-      "latest_post_id": 4815,
+      "latest_post_id": 4816,
       "fetched": 20
     },
     {
@@ -65,8 +65,8 @@
     },
     {
       "source": "https://vk.com/gouspt",
-      "community": "Саранский политехнический техникум",
-      "latest_post_id": 4077,
+      "community": "ГБУ ДПО РМ «ЦНППМ «Педагог 13.ру»",
+      "latest_post_id": 4078,
       "fetched": 20
     },
     {
@@ -107,8 +107,8 @@
     },
     {
       "source": "https://vk.com/official_page_sgpek",
-      "community": "ГБПОУ РМ \"СГПЭК\"",
-      "latest_post_id": 11428,
+      "community": "Спортивный клуб \"Здоровое поколение\" СГПЭК",
+      "latest_post_id": 11440,
       "fetched": 20
     },
     {
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15588,
+      "latest_post_id": 15595,
       "fetched": 20
     },
     {
@@ -282,7 +282,7 @@
     {
       "source": "https://vk.com/club166449275",
       "community": "Школа №9 | г.Саранск",
-      "latest_post_id": 8709,
+      "latest_post_id": 8711,
       "fetched": 20
     },
     {
@@ -312,7 +312,7 @@
     {
       "source": "https://vk.com/public215673429",
       "community": "МОУ \"Средняя школа №8\" гор. Саранск",
-      "latest_post_id": 4602,
+      "latest_post_id": 4605,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 47,
-  "mirrored_photos": 41,
-  "published_photos": 383,
+  "new_posts": 11,
+  "mirrored_photos": 9,
+  "published_photos": 392,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
