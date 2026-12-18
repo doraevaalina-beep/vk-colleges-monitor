@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T19:42:05.155208Z",
+  "checked_at": "2026-12-18T21:50:28.721464Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -89,8 +89,8 @@
     },
     {
       "source": "https://vk.com/public208110632",
-      "community": "НИЦ Мониторинга и профилактики",
-      "latest_post_id": 10176,
+      "community": "СТСУиПТ",
+      "latest_post_id": 10179,
       "fetched": 20
     },
     {
@@ -269,8 +269,8 @@
     },
     {
       "source": "https://vk.com/public171422852",
-      "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6446,
+      "community": "Первые школы №18 г.Саранск",
+      "latest_post_id": 6447,
       "fetched": 20
     },
     {
@@ -336,13 +336,13 @@
     {
       "source": "https://vk.com/club526150",
       "community": "МОУ «Школа № 30» г. Саранск Республика Мордовия",
-      "latest_post_id": 6875,
+      "latest_post_id": 6876,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public142331459",
       "community": "МОУ \"Ялгинская средняя общеобразовательня школа\"",
-      "latest_post_id": 7591,
+      "latest_post_id": 7593,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 11,
-  "mirrored_photos": 9,
-  "published_photos": 392,
+  "new_posts": 5,
+  "mirrored_photos": 3,
+  "published_photos": 395,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
