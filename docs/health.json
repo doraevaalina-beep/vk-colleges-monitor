@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T00:24:36.927700Z",
+  "checked_at": "2026-12-18T05:49:50.006874Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -12,7 +12,7 @@
     {
       "source": "https://vk.com/sst_rm",
       "community": "Саранский строительный техникум",
-      "latest_post_id": 14988,
+      "latest_post_id": 14991,
       "fetched": 20
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 82292,
+      "latest_post_id": 82324,
       "fetched": 20
     },
     {
@@ -150,7 +150,7 @@
     {
       "source": "https://vk.com/public194762632",
       "community": "«Средняя школа № 36» Саранск",
-      "latest_post_id": 5193,
+      "latest_post_id": 5195,
       "fetched": 20
     },
     {
@@ -161,8 +161,8 @@
     },
     {
       "source": "https://vk.com/club129703276",
-      "community": "Саранский строительный техникум",
-      "latest_post_id": 11913,
+      "community": "Средняя школа №35 | Саранск",
+      "latest_post_id": 11914,
       "fetched": 20
     },
     {
@@ -180,7 +180,7 @@
     {
       "source": "https://vk.com/public144012777",
       "community": "Лицей №43, г. Саранск",
-      "latest_post_id": 7007,
+      "latest_post_id": 7010,
       "fetched": 20
     },
     {
@@ -270,7 +270,7 @@
     {
       "source": "https://vk.com/public171422852",
       "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6437,
+      "latest_post_id": 6439,
       "fetched": 20
     },
     {
@@ -282,7 +282,7 @@
     {
       "source": "https://vk.com/club166449275",
       "community": "Школа №9 | г.Саранск",
-      "latest_post_id": 8706,
+      "latest_post_id": 8708,
       "fetched": 20
     },
     {
@@ -300,7 +300,7 @@
     {
       "source": "https://vk.com/public203691909",
       "community": "МОУ \"Средняя школа №37\"",
-      "latest_post_id": 5828,
+      "latest_post_id": 5829,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 0,
-  "mirrored_photos": 0,
-  "published_photos": 367,
+  "new_posts": 9,
+  "mirrored_photos": 9,
+  "published_photos": 376,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
