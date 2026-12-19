@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-19T17:31:47.558610Z",
+  "checked_at": "2026-12-19T20:28:13.785898Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
     {
       "source": "https://vk.com/samtrm",
       "community": "ГАПОУ РМ \"Саранский автомеханический техникум\"",
-      "latest_post_id": 12442,
+      "latest_post_id": 12443,
       "fetched": 20
     },
     {
@@ -42,13 +42,13 @@
     {
       "source": "https://vk.com/zppk_official",
       "community": "Зубово-Полянский педагогический колледж",
-      "latest_post_id": 4833,
+      "latest_post_id": 4834,
       "fetched": 20
     },
     {
       "source": "https://vk.com/public80925441",
       "community": "Атяшевский аграрный техникум",
-      "latest_post_id": 1796,
+      "latest_post_id": 1797,
       "fetched": 20
     },
     {
@@ -78,7 +78,7 @@
     {
       "source": "https://vk.com/stppp_professionalitet",
       "community": "Саранский техникум пищевой промышленности",
-      "latest_post_id": 5094,
+      "latest_post_id": 5096,
       "fetched": 20
     },
     {
@@ -90,7 +90,7 @@
     {
       "source": "https://vk.com/public208110632",
       "community": "СТСУиПТ",
-      "latest_post_id": 10179,
+      "latest_post_id": 10184,
       "fetched": 20
     },
     {
@@ -174,7 +174,7 @@
     {
       "source": "https://vk.com/public216577930",
       "community": "Гимназия №19 | г. Саранск",
-      "latest_post_id": 3622,
+      "latest_post_id": 3625,
       "fetched": 20
     },
     {
@@ -221,8 +221,8 @@
     },
     {
       "source": "https://vk.com/public195117146",
-      "community": "МОУ \"Ялгинская СОШ\" корпус 2 г.о.Саранск",
-      "latest_post_id": 4036,
+      "community": "Министерство образования Республики Мордовия",
+      "latest_post_id": 4037,
       "fetched": 20
     },
     {
@@ -270,7 +270,7 @@
     {
       "source": "https://vk.com/public171422852",
       "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6450,
+      "latest_post_id": 6451,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 11,
-  "mirrored_photos": 9,
-  "published_photos": 284,
+  "new_posts": 9,
+  "mirrored_photos": 6,
+  "published_photos": 290,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
