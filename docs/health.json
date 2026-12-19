@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T13:04:21.717935Z",
+  "checked_at": "2026-12-19T17:31:47.558610Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -138,7 +138,7 @@
     {
       "source": "https://vk.com/club59095536",
       "community": "МОУ \"Средняя школа №11\"",
-      "latest_post_id": 15662,
+      "latest_post_id": 15663,
       "fetched": 20
     },
     {
@@ -180,7 +180,7 @@
     {
       "source": "https://vk.com/public144012777",
       "community": "Лицей №43, г. Саранск",
-      "latest_post_id": 7013,
+      "latest_post_id": 7022,
       "fetched": 20
     },
     {
@@ -216,7 +216,7 @@
     {
       "source": "https://vk.com/public92009976",
       "community": "Гимназия №20",
-      "latest_post_id": 9846,
+      "latest_post_id": 9848,
       "fetched": 20
     },
     {
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15597,
+      "latest_post_id": 15599,
       "fetched": 20
     },
     {
@@ -258,7 +258,7 @@
     {
       "source": "https://vk.com/club154276223",
       "community": "МОУ \"Луховский лицей\"",
-      "latest_post_id": 5466,
+      "latest_post_id": 5468,
       "fetched": 20
     },
     {
@@ -330,7 +330,7 @@
     {
       "source": "https://vk.com/public164250189",
       "community": "Школа №24| Саранск",
-      "latest_post_id": 5210,
+      "latest_post_id": 5212,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 61,
-  "mirrored_photos": 24,
-  "published_photos": 363,
+  "new_posts": 11,
+  "mirrored_photos": 9,
+  "published_photos": 284,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
