@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T21:50:28.721464Z",
+  "checked_at": "2026-12-19T01:08:44.972366Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -426,8 +426,8 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 5,
-  "mirrored_photos": 3,
+  "new_posts": 0,
+  "mirrored_photos": 0,
   "published_photos": 395,
   "image_errors": [],
   "built_visuals": 0,
