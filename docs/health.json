@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T02:15:30.955771Z",
+  "checked_at": "2026-12-20T08:40:53.313273Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -17,8 +17,8 @@
     },
     {
       "source": "https://vk.com/club53727363",
-      "community": "Республика Мордовия",
-      "latest_post_id": 11079,
+      "community": "Министерство образования Республики Мордовия",
+      "latest_post_id": 11080,
       "fetched": 20
     },
     {
@@ -30,7 +30,7 @@
     {
       "source": "https://vk.com/ipc_hgo_mlclass_fv_informatica",
       "community": "Ичалковский педагогический колледж",
-      "latest_post_id": 6838,
+      "latest_post_id": 6841,
       "fetched": 20
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 82413,
+      "latest_post_id": 82447,
       "fetched": 20
     },
     {
@@ -89,8 +89,8 @@
     },
     {
       "source": "https://vk.com/public208110632",
-      "community": "СТСУиПТ",
-      "latest_post_id": 10184,
+      "community": "Министерство образования Республики Мордовия",
+      "latest_post_id": 10187,
       "fetched": 20
     },
     {
@@ -138,7 +138,7 @@
     {
       "source": "https://vk.com/club59095536",
       "community": "МОУ \"Средняя школа №11\"",
-      "latest_post_id": 15663,
+      "latest_post_id": 15664,
       "fetched": 20
     },
     {
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15599,
+      "latest_post_id": 15600,
       "fetched": 20
     },
     {
@@ -299,8 +299,8 @@
     },
     {
       "source": "https://vk.com/public203691909",
-      "community": "МОУ \"Средняя школа №37\"",
-      "latest_post_id": 5832,
+      "community": "Навигаторы Детства | Мордовия",
+      "latest_post_id": 5833,
       "fetched": 20
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 1,
-  "mirrored_photos": 0,
-  "published_photos": 275,
+  "new_posts": 6,
+  "mirrored_photos": 3,
+  "published_photos": 277,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
