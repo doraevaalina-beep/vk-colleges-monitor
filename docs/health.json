@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T23:22:32.383429Z",
+  "checked_at": "2026-12-20T02:15:30.955771Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -323,8 +323,8 @@
     },
     {
       "source": "https://vk.com/public171854359",
-      "community": "МОУ «СОШ №22»",
-      "latest_post_id": 9160,
+      "community": "Министерство образования Республики Мордовия",
+      "latest_post_id": 9162,
       "fetched": 20
     },
     {
@@ -426,7 +426,7 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 0,
+  "new_posts": 1,
   "mirrored_photos": 0,
   "published_photos": 275,
   "image_errors": [],
