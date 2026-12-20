@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T19:31:57.206120Z",
+  "checked_at": "2026-12-20T22:42:36.936222Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15613,
+      "latest_post_id": 15621,
       "fetched": 20
     },
     {
@@ -427,8 +427,8 @@
     }
   ],
   "new_posts": 4,
-  "mirrored_photos": 2,
-  "published_photos": 209,
+  "mirrored_photos": 4,
+  "published_photos": 201,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
