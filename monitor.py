@@ -39,9 +39,10 @@ DEFAULT_REPO = "doraevaalina-beep/vk-colleges-monitor"
 
 # VK with a service token is conservative at ~3 calls/sec.
 REQUEST_DELAY = 0.42
-POSTS_PER_SOURCE = 20
-KEEP_HOURS = 72
-MAX_ITEMS = 1000
+POSTS_PER_SOURCE = 100
+KEEP_HOURS = 168
+MAX_ITEMS = 5000
+MAX_PAGES_PER_SOURCE = 20
 # One original VK photo is enough for the visual card preview.
 MAX_MIRRORED_PHOTOS_PER_POST = 1
 
@@ -89,9 +90,11 @@ def wall_params(slug):
         params["domain"] = slug
     return params
 
-def vk_request(session, token, slug):
+def vk_request(session, token, slug, offset=0):
     headers = {"Authorization": f"Bearer {token}"}
-    r = session.get(API_URL, params=wall_params(slug), headers=headers, timeout=20)
+    params = wall_params(slug)
+    params['offset'] = offset
+    r = session.get(API_URL, params=params, headers=headers, timeout=20)
     r.raise_for_status()
     payload = r.json()
     if "error" in payload:
@@ -438,7 +441,21 @@ def main():
     for idx, (source_url, slug) in enumerate(sources, start=1):
         try:
             resp = vk_request(session, token, slug)
-            posts = resp.get("items") or []
+            posts = list(resp.get("items") or [])
+            page = posts
+            cutoff_ts = (utcnow() - timedelta(hours=KEEP_HOURS)).timestamp()
+            pages = 1
+            while len(page) == POSTS_PER_SOURCE and not any(
+                p.get('date', 0) < cutoff_ts and not p.get('is_pinned') for p in page
+            ) and pages < MAX_PAGES_PER_SOURCE:
+                time.sleep(REQUEST_DELAY)
+                page = vk_request(session, token, slug, pages * POSTS_PER_SOURCE).get('items') or []
+                posts.extend(page)
+                pages += 1
+            if pages == MAX_PAGES_PER_SOURCE and len(page) == POSTS_PER_SOURCE and not any(
+                p.get('date', 0) < cutoff_ts and not p.get('is_pinned') for p in page
+            ):
+                health['errors'].append({'source': source_url, 'error': 'Pagination cap reached; coverage incomplete'})
             name = community_name(resp, slug)
             st = state["sources"].get(slug, {})
             old_max = st.get("max_post_id")
@@ -446,13 +463,9 @@ def main():
             ids = [p.get("id") for p in posts if isinstance(p.get("id"), int)]
             current_max = max(ids) if ids else old_max
 
-            # First successful run for a source establishes a baseline.
-            # Existing posts are NOT emitted as "new".
-            if old_max is None:
-                new_posts = []
-            else:
-                new_posts = [p for p in posts if isinstance(p.get("id"), int) and p["id"] > old_max]
-                new_posts.sort(key=lambda p: (p.get("date", 0), p.get("id", 0)))
+            # Backfill the entire rolling window, including missed IDs.
+            new_posts = [p for p in posts if isinstance(p.get("id"), int) and p.get("date", 0) >= cutoff_ts]
+            new_posts.sort(key=lambda p: (p.get("date", 0), p.get("id", 0)))
 
             for p in new_posts:
                 item = make_item(source_url, name, p, discovered_at)
@@ -487,12 +500,14 @@ def main():
     kept = []
     for it in feed_items:
         try:
-            dt = datetime.fromisoformat(it["discovered_at"].replace("Z", "+00:00"))
+            dt = datetime.fromisoformat(it["published_at"].replace("Z", "+00:00"))
         except Exception:
             continue
         if dt >= cutoff:
             kept.append(it)
     kept.sort(key=lambda x: (x.get("published_at", ""), x.get("post_url", "")), reverse=True)
+    health["feed_truncated"] = len(kept) > MAX_ITEMS
+    health["items_before_cap"] = len(kept)
     kept = kept[:MAX_ITEMS]
 
     # Backfill current feed as well as future posts. This means the posts already
