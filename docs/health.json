@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T18:50:07.293060Z",
+  "checked_at": "2026-12-22T01:17:02.166506Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -30,7 +30,7 @@
     {
       "source": "https://vk.com/ipc_hgo_mlclass_fv_informatica",
       "community": "Ичалковский педагогический колледж",
-      "latest_post_id": 6843,
+      "latest_post_id": 6844,
       "fetched": 20
     },
     {
@@ -269,8 +269,8 @@
     },
     {
       "source": "https://vk.com/public171422852",
-      "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6470,
+      "community": "Библиотека №16 им. А.М. Горького города Саранска",
+      "latest_post_id": 6471,
       "fetched": 20
     },
     {
@@ -324,7 +324,7 @@
     {
       "source": "https://vk.com/public171854359",
       "community": "МОУ «СОШ №22»",
-      "latest_post_id": 9173,
+      "latest_post_id": 9177,
       "fetched": 20
     },
     {
@@ -426,16 +426,10 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 147,
-  "mirrored_photos": 122,
-  "published_photos": 303,
-  "image_errors": [
-    {
-      "post_url": "https://vk.com/wall-213660027_179082",
-      "photo_url": "https://sun9-46.userapi.com/s/v1/ig2/k_r3kvc2gVPcDBdMOrF-ZZ8RdRfmsc34SdcAqHTEu7ESOnh4mSBLK_bic7axdGpBueOE4PiuWi4JeBsRD3gDkyPPzmsMKQ.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x1080,2560x1920&from=bu&cs=1280x0",
-      "error": "499 Client Error: status code 499 for url: https://sun9-46.userapi.com/s/v1/ig2/k_r3kvc2gVPcDBdMOrF-ZZ8RdRfmsc34SdcAqHTEu7ESOnh4mSBLK_bic7axdGpBueOE4PiuWi4JeBsRD3gDkyPPzmsMKQ.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960,1440x108"
-    }
-  ],
+  "new_posts": 3,
+  "mirrored_photos": 2,
+  "published_photos": 292,
+  "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
   "reused_visuals": 0,
