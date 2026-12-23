@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-23T16:28:52.407083Z",
+  "checked_at": "2026-12-23T21:29:19.828269Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
     {
       "source": "https://vk.com/samtrm",
       "community": "ГАПОУ РМ \"Саранский автомеханический техникум\"",
-      "latest_post_id": 12460,
+      "latest_post_id": 12463,
       "fetched": 100
     },
     {
@@ -17,14 +17,14 @@
     },
     {
       "source": "https://vk.com/club53727363",
-      "community": "Федеральный центр «Профилактика» | ФГБНУ «ИИДСВ»",
-      "latest_post_id": 11107,
+      "community": "Саранский электромеханический колледж",
+      "latest_post_id": 11108,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club181850079",
       "community": "ГБПОУ РМ \"Ардатовский аграрный техникум\"",
-      "latest_post_id": 4832,
+      "latest_post_id": 4836,
       "fetched": 100
     },
     {
@@ -77,8 +77,8 @@
     },
     {
       "source": "https://vk.com/stppp_professionalitet",
-      "community": "НИЦ Мониторинга и профилактики",
-      "latest_post_id": 5105,
+      "community": "Саранский техникум пищевой промышленности",
+      "latest_post_id": 5106,
       "fetched": 100
     },
     {
@@ -89,8 +89,8 @@
     },
     {
       "source": "https://vk.com/public208110632",
-      "community": "СТСУиПТ",
-      "latest_post_id": 10224,
+      "community": "НИЦ Мониторинга и профилактики",
+      "latest_post_id": 10228,
       "fetched": 100
     },
     {
@@ -144,7 +144,7 @@
     {
       "source": "https://vk.com/club148125790",
       "community": "38tv - Новости",
-      "latest_post_id": 10245,
+      "latest_post_id": 10246,
       "fetched": 100
     },
     {
@@ -168,13 +168,13 @@
     {
       "source": "https://vk.com/club103710305",
       "community": "МОУ «Средняя школа №27» г.о. Саранск",
-      "latest_post_id": 4579,
+      "latest_post_id": 4581,
       "fetched": 100
     },
     {
       "source": "https://vk.com/public216577930",
       "community": "Гимназия №19 | г. Саранск",
-      "latest_post_id": 3628,
+      "latest_post_id": 3635,
       "fetched": 100
     },
     {
@@ -204,13 +204,13 @@
     {
       "source": "https://vk.com/club166487726",
       "community": "Гимназия № 12 | Саранск",
-      "latest_post_id": 7560,
+      "latest_post_id": 7563,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club819936",
       "community": "МОУ \"Гимназия № 23\" г. о. Саранск",
-      "latest_post_id": 11711,
+      "latest_post_id": 11715,
       "fetched": 100
     },
     {
@@ -258,7 +258,7 @@
     {
       "source": "https://vk.com/club154276223",
       "community": "МОУ \"Луховский лицей\"",
-      "latest_post_id": 5476,
+      "latest_post_id": 5477,
       "fetched": 100
     },
     {
@@ -282,7 +282,7 @@
     {
       "source": "https://vk.com/club166449275",
       "community": "Школа №9 | г.Саранск",
-      "latest_post_id": 8731,
+      "latest_post_id": 8733,
       "fetched": 100
     },
     {
@@ -294,7 +294,7 @@
     {
       "source": "https://vk.com/public1571309",
       "community": "МОУ СРЕДНЯЯ ШКОЛА  32 г.о.Саранск",
-      "latest_post_id": 27090,
+      "latest_post_id": 27094,
       "fetched": 100
     },
     {
@@ -318,7 +318,7 @@
     {
       "source": "https://vk.com/public153117774",
       "community": "ЦО \"Тавла\" - СОШ №17 им. З.В. Ермольевой",
-      "latest_post_id": 43325,
+      "latest_post_id": 43353,
       "fetched": 100
     },
     {
@@ -353,8 +353,8 @@
     },
     {
       "source": "https://vk.com/public195089396",
-      "community": "Гимназия 29",
-      "latest_post_id": 7730,
+      "community": "Музей военного и трудового подвига",
+      "latest_post_id": 7732,
       "fetched": 100
     },
     {
@@ -384,7 +384,7 @@
     {
       "source": "https://vk.com/club48794793",
       "community": "Средняя общеобразовательная школа №1 г.о.Саранск",
-      "latest_post_id": 4870,
+      "latest_post_id": 4871,
       "fetched": 100
     },
     {
@@ -402,13 +402,13 @@
     {
       "source": "https://vk.com/club175038308",
       "community": "Школа №39 | Саранск",
-      "latest_post_id": 12227,
+      "latest_post_id": 12231,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club205421801",
       "community": "Саранский медицинский колледж",
-      "latest_post_id": 5203,
+      "latest_post_id": 5209,
       "fetched": 100
     }
   ],
@@ -426,26 +426,10 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 105,
-  "mirrored_photos": 61,
-  "published_photos": 783,
-  "image_errors": [
-    {
-      "post_url": "https://vk.com/wall-206918978_8601",
-      "photo_url": "https://sun9-65.userapi.com/s/v1/ig2/8-aWgaYhLjKMOyRxgbuGk0BwotJKoz4ByJyoD7WWcxh1Nm2VvcSJfhAQk04PGbvBai783ymywVpEHfLZy6p88R8o.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960&from=bu&cs=1280x0",
-      "error": "499 Client Error: status code 499 for url: https://sun9-65.userapi.com/s/v1/ig2/8-aWgaYhLjKMOyRxgbuGk0BwotJKoz4ByJyoD7WWcxh1Nm2VvcSJfhAQk04PGbvBai783ymywVpEHfLZy6p88R8o.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x180,360x270,480x360,540x405,640x480,720x540,1080x810,1280x960&from=bu&cs=128"
-    },
-    {
-      "post_url": "https://vk.com/wall-206918978_8600",
-      "photo_url": "https://sun9-71.userapi.com/s/v1/ig2/0iMiesdBUrSAO31-D-Lt6FQIROm7oRg5ke8ZcqtPQhXrGVehcCbSWUz7J0WME13qN_4JoxS0M0Ajw8EyTF3BSZJs.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x181,360x271,480x361,540x407,640x482,720x542,1080x813,1280x964&from=bu&cs=1280x0",
-      "error": "499 Client Error: status code 499 for url: https://sun9-71.userapi.com/s/v1/ig2/0iMiesdBUrSAO31-D-Lt6FQIROm7oRg5ke8ZcqtPQhXrGVehcCbSWUz7J0WME13qN_4JoxS0M0Ajw8EyTF3BSZJs.jpg?quality=95&as=32x24,48x36,72x54,108x81,160x120,240x181,360x271,480x361,540x407,640x482,720x542,1080x813,1280x964&from=bu&cs=128"
-    },
-    {
-      "post_url": "https://vk.com/wall-208110632_10221",
-      "photo_url": "https://sun9-67.userapi.com/s/v1/ig2/d2MxOXpcZecxVxmGddo-C18RHU4yI5lJPwvfk_eqDUDenq7xYrmm983aVoLz7Xkno-a7pMP9R6HHfjx0zQeaVnso.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,1800x1200&from=bu&cs=1280x0",
-      "error": "499 Client Error: status code 499 for url: https://sun9-67.userapi.com/s/v1/ig2/d2MxOXpcZecxVxmGddo-C18RHU4yI5lJPwvfk_eqDUDenq7xYrmm983aVoLz7Xkno-a7pMP9R6HHfjx0zQeaVnso.jpg?quality=95&as=32x21,48x32,72x48,108x72,160x107,240x160,360x240,480x320,540x360,640x427,720x480,1080x720,1280x853,1440x960,1800x"
-    }
-  ],
+  "new_posts": 31,
+  "mirrored_photos": 30,
+  "published_photos": 796,
+  "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
   "reused_visuals": 0,
@@ -453,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 1070,
+  "items_before_cap": 1080,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
