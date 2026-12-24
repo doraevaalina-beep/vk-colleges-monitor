@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-24T16:19:47.068492Z",
+  "checked_at": "2026-12-24T21:26:19.039877Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
     {
       "source": "https://vk.com/samtrm",
       "community": "ГАПОУ РМ \"Саранский автомеханический техникум\"",
-      "latest_post_id": 12465,
+      "latest_post_id": 12467,
       "fetched": 100
     },
     {
@@ -30,7 +30,7 @@
     {
       "source": "https://vk.com/ipc_hgo_mlclass_fv_informatica",
       "community": "Ичалковский педагогический колледж",
-      "latest_post_id": 6861,
+      "latest_post_id": 6862,
       "fetched": 100
     },
     {
@@ -90,13 +90,13 @@
     {
       "source": "https://vk.com/public208110632",
       "community": "СТСУиПТ",
-      "latest_post_id": 10230,
+      "latest_post_id": 10233,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club7503608",
       "community": "ГБПОУ РМ \"Кемлянский аграрный колледж\"",
-      "latest_post_id": 4680,
+      "latest_post_id": 4681,
       "fetched": 100
     },
     {
@@ -126,7 +126,7 @@
     {
       "source": "https://vk.com/club34313558",
       "community": "ГБПОУ РМ \"Краснослободский аграрный техникум\"",
-      "latest_post_id": 3287,
+      "latest_post_id": 3288,
       "fetched": 99
     },
     {
@@ -144,7 +144,7 @@
     {
       "source": "https://vk.com/club148125790",
       "community": "38tv - Новости",
-      "latest_post_id": 10253,
+      "latest_post_id": 10254,
       "fetched": 100
     },
     {
@@ -204,13 +204,13 @@
     {
       "source": "https://vk.com/club166487726",
       "community": "Гимназия № 12 | Саранск",
-      "latest_post_id": 7565,
+      "latest_post_id": 7569,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club819936",
       "community": "МОУ \"Гимназия № 23\" г. о. Саранск",
-      "latest_post_id": 11729,
+      "latest_post_id": 11730,
       "fetched": 100
     },
     {
@@ -252,7 +252,7 @@
     {
       "source": "https://vk.com/public200835009",
       "community": "МОУ \"Лицей №4\" г.Саранск",
-      "latest_post_id": 5508,
+      "latest_post_id": 5509,
       "fetched": 100
     },
     {
@@ -282,7 +282,7 @@
     {
       "source": "https://vk.com/club166449275",
       "community": "Школа №9 | г.Саранск",
-      "latest_post_id": 8738,
+      "latest_post_id": 8739,
       "fetched": 100
     },
     {
@@ -311,8 +311,8 @@
     },
     {
       "source": "https://vk.com/public215673429",
-      "community": "МОУ \"Средняя школа №8\" гор. Саранск",
-      "latest_post_id": 4632,
+      "community": "ПО Движения Первых | МОУ \"Средняя школа №8\"",
+      "latest_post_id": 4633,
       "fetched": 100
     },
     {
@@ -324,7 +324,7 @@
     {
       "source": "https://vk.com/public171854359",
       "community": "МОУ «СОШ №22»",
-      "latest_post_id": 9190,
+      "latest_post_id": 9196,
       "fetched": 100
     },
     {
@@ -342,13 +342,13 @@
     {
       "source": "https://vk.com/public142331459",
       "community": "МОУ \"Ялгинская средняя общеобразовательня школа\"",
-      "latest_post_id": 7619,
+      "latest_post_id": 7621,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club186187361",
       "community": "МОУ СОШ №2 им.Героя Советского Союза П.И.Орлова",
-      "latest_post_id": 5977,
+      "latest_post_id": 5979,
       "fetched": 100
     },
     {
@@ -402,7 +402,7 @@
     {
       "source": "https://vk.com/club175038308",
       "community": "Школа №39 | Саранск",
-      "latest_post_id": 12243,
+      "latest_post_id": 12246,
       "fetched": 100
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 99,
-  "mirrored_photos": 53,
-  "published_photos": 804,
+  "new_posts": 19,
+  "mirrored_photos": 14,
+  "published_photos": 797,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 1132,
+  "items_before_cap": 1128,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
