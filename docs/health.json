@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T21:26:19.039877Z",
+  "checked_at": "2026-12-25T01:41:16.029811Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 82761,
+      "latest_post_id": 82804,
       "fetched": 100
     },
     {
@@ -90,7 +90,7 @@
     {
       "source": "https://vk.com/public208110632",
       "community": "СТСУиПТ",
-      "latest_post_id": 10233,
+      "latest_post_id": 10234,
       "fetched": 100
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 19,
-  "mirrored_photos": 14,
-  "published_photos": 797,
+  "new_posts": 2,
+  "mirrored_photos": 1,
+  "published_photos": 798,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 1128,
+  "items_before_cap": 1130,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
