@@ -1,6 +1,6 @@
 {
   "run_id": "51814270594",
   "event": "schedule",
-  "started_at": "2026-12-25T16:26:13Z",
-  "status": "running"
+  "finished_at": "2026-12-25T16:32:48Z",
+  "status": "success"
 }
