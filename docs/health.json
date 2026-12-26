@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-25T21:30:15.513368Z",
+  "checked_at": "2026-12-26T01:34:28.302724Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -126,7 +126,7 @@
     {
       "source": "https://vk.com/club34313558",
       "community": "ГБПОУ РМ \"Краснослободский аграрный техникум\"",
-      "latest_post_id": 3288,
+      "latest_post_id": 3289,
       "fetched": 99
     },
     {
@@ -311,8 +311,8 @@
     },
     {
       "source": "https://vk.com/public215673429",
-      "community": "МОУ \"Средняя школа №8\" гор. Саранск",
-      "latest_post_id": 4634,
+      "community": "Трудовой отряд подростков «Умка» школа №8",
+      "latest_post_id": 4635,
       "fetched": 100
     },
     {
@@ -426,8 +426,8 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 15,
-  "mirrored_photos": 11,
+  "new_posts": 2,
+  "mirrored_photos": 0,
   "published_photos": 783,
   "image_errors": [],
   "built_visuals": 0,
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 1130,
+  "items_before_cap": 1132,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
