@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T19:21:49.957349Z",
+  "checked_at": "2026-12-26T22:58:42.097894Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -90,7 +90,7 @@
     {
       "source": "https://vk.com/public208110632",
       "community": "СТСУиПТ",
-      "latest_post_id": 10234,
+      "latest_post_id": 10237,
       "fetched": 100
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 17,
-  "mirrored_photos": 13,
-  "published_photos": 795,
+  "new_posts": 2,
+  "mirrored_photos": 2,
+  "published_photos": 796,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
