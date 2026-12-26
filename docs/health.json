@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T14:50:46.309963Z",
+  "checked_at": "2026-12-26T19:21:49.957349Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -42,13 +42,13 @@
     {
       "source": "https://vk.com/zppk_official",
       "community": "Зубово-Полянский педагогический колледж",
-      "latest_post_id": 4842,
+      "latest_post_id": 4846,
       "fetched": 100
     },
     {
       "source": "https://vk.com/public80925441",
       "community": "Атяшевский аграрный техникум",
-      "latest_post_id": 1808,
+      "latest_post_id": 1811,
       "fetched": 100
     },
     {
@@ -102,7 +102,7 @@
     {
       "source": "https://vk.com/tkmmp",
       "community": "ГБПОУ РМ \"ТКММП им. Ю.В. Тутукова\"",
-      "latest_post_id": 179488,
+      "latest_post_id": 179540,
       "fetched": 100
     },
     {
@@ -222,7 +222,7 @@
     {
       "source": "https://vk.com/public195117146",
       "community": "МОУ \"Ялгинская СОШ\" корпус 2 г.о.Саранск",
-      "latest_post_id": 4085,
+      "latest_post_id": 4088,
       "fetched": 100
     },
     {
@@ -252,7 +252,7 @@
     {
       "source": "https://vk.com/public200835009",
       "community": "МОУ \"Лицей №4\" г.Саранск",
-      "latest_post_id": 5515,
+      "latest_post_id": 5517,
       "fetched": 100
     },
     {
@@ -270,7 +270,7 @@
     {
       "source": "https://vk.com/public171422852",
       "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6486,
+      "latest_post_id": 6490,
       "fetched": 100
     },
     {
@@ -294,7 +294,7 @@
     {
       "source": "https://vk.com/public1571309",
       "community": "МОУ СРЕДНЯЯ ШКОЛА  32 г.о.Саранск",
-      "latest_post_id": 27120,
+      "latest_post_id": 27123,
       "fetched": 100
     },
     {
@@ -318,7 +318,7 @@
     {
       "source": "https://vk.com/public153117774",
       "community": "ЦО \"Тавла\" - СОШ №17 им. З.В. Ермольевой",
-      "latest_post_id": 43503,
+      "latest_post_id": 43504,
       "fetched": 100
     },
     {
@@ -330,7 +330,7 @@
     {
       "source": "https://vk.com/public164250189",
       "community": "Школа №24| Саранск",
-      "latest_post_id": 5220,
+      "latest_post_id": 5221,
       "fetched": 100
     },
     {
@@ -342,13 +342,13 @@
     {
       "source": "https://vk.com/public142331459",
       "community": "МОУ \"Ялгинская средняя общеобразовательня школа\"",
-      "latest_post_id": 7628,
+      "latest_post_id": 7636,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club186187361",
       "community": "МОУ СОШ №2 им.Героя Советского Союза П.И.Орлова",
-      "latest_post_id": 5985,
+      "latest_post_id": 5986,
       "fetched": 100
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 69,
-  "mirrored_photos": 20,
-  "published_photos": 792,
+  "new_posts": 17,
+  "mirrored_photos": 13,
+  "published_photos": 795,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 1122,
+  "items_before_cap": 1125,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
