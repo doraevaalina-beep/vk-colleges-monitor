@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26T22:58:42.097894Z",
+  "checked_at": "2026-12-27T02:25:16.760702Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -426,8 +426,8 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 2,
-  "mirrored_photos": 2,
+  "new_posts": 0,
+  "mirrored_photos": 0,
   "published_photos": 796,
   "image_errors": [],
   "built_visuals": 0,
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 1125,
+  "items_before_cap": 1124,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
