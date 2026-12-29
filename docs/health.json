@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T17:51:44.571735Z",
+  "checked_at": "2026-12-29T23:25:21.249210Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -30,7 +30,7 @@
     {
       "source": "https://vk.com/ipc_hgo_mlclass_fv_informatica",
       "community": "Ичалковский педагогический колледж",
-      "latest_post_id": 6873,
+      "latest_post_id": 6874,
       "fetched": 100
     },
     {
@@ -126,7 +126,7 @@
     {
       "source": "https://vk.com/club34313558",
       "community": "ГБПОУ РМ \"Краснослободский аграрный техникум\"",
-      "latest_post_id": 3292,
+      "latest_post_id": 3293,
       "fetched": 99
     },
     {
@@ -174,7 +174,7 @@
     {
       "source": "https://vk.com/public216577930",
       "community": "Гимназия №19 | г. Саранск",
-      "latest_post_id": 3653,
+      "latest_post_id": 3655,
       "fetched": 100
     },
     {
@@ -228,7 +228,7 @@
     {
       "source": "https://vk.com/club351497",
       "community": "МОУ \"Лицей № 7\"",
-      "latest_post_id": 16362,
+      "latest_post_id": 16365,
       "fetched": 100
     },
     {
@@ -294,7 +294,7 @@
     {
       "source": "https://vk.com/public1571309",
       "community": "МОУ СРЕДНЯЯ ШКОЛА  32 г.о.Саранск",
-      "latest_post_id": 27137,
+      "latest_post_id": 27146,
       "fetched": 100
     },
     {
@@ -312,13 +312,13 @@
     {
       "source": "https://vk.com/public215673429",
       "community": "МОУ \"Средняя школа №8\" гор. Саранск",
-      "latest_post_id": 4650,
+      "latest_post_id": 4651,
       "fetched": 100
     },
     {
       "source": "https://vk.com/public153117774",
       "community": "ЦО \"Тавла\" - СОШ №17 им. З.В. Ермольевой",
-      "latest_post_id": 43565,
+      "latest_post_id": 43569,
       "fetched": 100
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 51,
-  "mirrored_photos": 43,
-  "published_photos": 702,
+  "new_posts": 11,
+  "mirrored_photos": 9,
+  "published_photos": 705,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 1013,
+  "items_before_cap": 1017,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
