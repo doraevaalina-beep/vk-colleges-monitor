@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T18:53:20.940826Z",
+  "checked_at": "2026-12-29T02:18:25.278148Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 83127,
+      "latest_post_id": 83148,
       "fetched": 100
     },
     {
@@ -108,7 +108,7 @@
     {
       "source": "https://vk.com/official_page_sgpek",
       "community": "ГБПОУ РМ \"СГПЭК\"",
-      "latest_post_id": 11482,
+      "latest_post_id": 11485,
       "fetched": 100
     },
     {
@@ -144,7 +144,7 @@
     {
       "source": "https://vk.com/club148125790",
       "community": "38tv - Новости",
-      "latest_post_id": 10291,
+      "latest_post_id": 10292,
       "fetched": 100
     },
     {
@@ -210,7 +210,7 @@
     {
       "source": "https://vk.com/club819936",
       "community": "МОУ \"Гимназия № 23\" г. о. Саранск",
-      "latest_post_id": 11751,
+      "latest_post_id": 11752,
       "fetched": 100
     },
     {
@@ -228,7 +228,7 @@
     {
       "source": "https://vk.com/club351497",
       "community": "МОУ \"Лицей № 7\"",
-      "latest_post_id": 16352,
+      "latest_post_id": 16362,
       "fetched": 100
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 113,
-  "mirrored_photos": 103,
-  "published_photos": 738,
+  "new_posts": 6,
+  "mirrored_photos": 4,
+  "published_photos": 741,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 1065,
+  "items_before_cap": 1067,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
