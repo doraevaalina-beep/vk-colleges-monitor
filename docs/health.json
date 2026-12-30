@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-29T23:25:21.249210Z",
+  "checked_at": "2026-12-30T03:41:40.559387Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -90,7 +90,7 @@
     {
       "source": "https://vk.com/public208110632",
       "community": "СТСУиПТ",
-      "latest_post_id": 10246,
+      "latest_post_id": 10247,
       "fetched": 100
     },
     {
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15713,
+      "latest_post_id": 15720,
       "fetched": 100
     },
     {
@@ -270,7 +270,7 @@
     {
       "source": "https://vk.com/public171422852",
       "community": "МОУ \" Средняя школа  №18\" г. Саранск",
-      "latest_post_id": 6507,
+      "latest_post_id": 6508,
       "fetched": 100
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 11,
-  "mirrored_photos": 9,
-  "published_photos": 705,
+  "new_posts": 5,
+  "mirrored_photos": 4,
+  "published_photos": 709,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 1017,
+  "items_before_cap": 1022,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
