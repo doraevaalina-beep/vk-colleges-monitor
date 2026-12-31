@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T15:40:03.563281Z",
+  "checked_at": "2026-12-31T21:48:27.379074Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -18,7 +18,7 @@
     {
       "source": "https://vk.com/club53727363",
       "community": "Саранский электромеханический колледж",
-      "latest_post_id": 11147,
+      "latest_post_id": 11149,
       "fetched": 100
     },
     {
@@ -30,7 +30,7 @@
     {
       "source": "https://vk.com/ipc_hgo_mlclass_fv_informatica",
       "community": "Ичалковский педагогический колледж",
-      "latest_post_id": 6878,
+      "latest_post_id": 6879,
       "fetched": 100
     },
     {
@@ -48,7 +48,7 @@
     {
       "source": "https://vk.com/public80925441",
       "community": "Атяшевский аграрный техникум",
-      "latest_post_id": 1817,
+      "latest_post_id": 1818,
       "fetched": 100
     },
     {
@@ -60,7 +60,7 @@
     {
       "source": "https://vk.com/club187845508",
       "community": "Темниковский сельскохозяйственный колледж",
-      "latest_post_id": 83226,
+      "latest_post_id": 83266,
       "fetched": 100
     },
     {
@@ -114,19 +114,19 @@
     {
       "source": "https://vk.com/technical_ait",
       "community": "ГБПОУ РМ Алексеевский индустриальный техникум\"",
-      "latest_post_id": 2375,
+      "latest_post_id": 2376,
       "fetched": 100
     },
     {
       "source": "https://vk.com/kaskrm",
       "community": "Ковылкинский аграрно-строительный колледж",
-      "latest_post_id": 32616,
+      "latest_post_id": 32828,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club34313558",
       "community": "ГБПОУ РМ \"Краснослободский аграрный техникум\"",
-      "latest_post_id": 3293,
+      "latest_post_id": 3294,
       "fetched": 99
     },
     {
@@ -138,13 +138,13 @@
     {
       "source": "https://vk.com/club59095536",
       "community": "МОУ \"Средняя школа №11\"",
-      "latest_post_id": 15716,
+      "latest_post_id": 15717,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club148125790",
       "community": "38tv - Новости",
-      "latest_post_id": 10314,
+      "latest_post_id": 10317,
       "fetched": 100
     },
     {
@@ -180,7 +180,7 @@
     {
       "source": "https://vk.com/public144012777",
       "community": "Лицей №43, г. Саранск",
-      "latest_post_id": 7051,
+      "latest_post_id": 7055,
       "fetched": 100
     },
     {
@@ -294,7 +294,7 @@
     {
       "source": "https://vk.com/public1571309",
       "community": "МОУ СРЕДНЯЯ ШКОЛА  32 г.о.Саранск",
-      "latest_post_id": 27155,
+      "latest_post_id": 27157,
       "fetched": 100
     },
     {
@@ -312,13 +312,13 @@
     {
       "source": "https://vk.com/public215673429",
       "community": "МОУ \"Средняя школа №8\" гор. Саранск",
-      "latest_post_id": 4655,
+      "latest_post_id": 4657,
       "fetched": 100
     },
     {
       "source": "https://vk.com/public153117774",
       "community": "ЦО \"Тавла\" - СОШ №17 им. З.В. Ермольевой",
-      "latest_post_id": 43630,
+      "latest_post_id": 43633,
       "fetched": 100
     },
     {
@@ -366,7 +366,7 @@
     {
       "source": "https://vk.com/club95243821",
       "community": "Мордва ZAнаших!",
-      "latest_post_id": 11690,
+      "latest_post_id": 11691,
       "fetched": 100
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 38,
-  "mirrored_photos": 30,
-  "published_photos": 616,
+  "new_posts": 14,
+  "mirrored_photos": 12,
+  "published_photos": 609,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 862,
+  "items_before_cap": 850,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
