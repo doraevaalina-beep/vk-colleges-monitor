@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-31T21:48:27.379074Z",
+  "checked_at": "2027-01-01T02:36:02.228282Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -96,7 +96,7 @@
     {
       "source": "https://vk.com/club7503608",
       "community": "ГБПОУ РМ \"Кемлянский аграрный колледж\"",
-      "latest_post_id": 4686,
+      "latest_post_id": 4687,
       "fetched": 100
     },
     {
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 14,
-  "mirrored_photos": 12,
-  "published_photos": 609,
+  "new_posts": 1,
+  "mirrored_photos": 1,
+  "published_photos": 610,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 850,
+  "items_before_cap": 851,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
