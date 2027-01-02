@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-02T05:50:10.642432Z",
+  "checked_at": "2027-01-02T13:27:59.133674Z",
   "api_version": "5.199",
   "source_count": 71,
   "ok": [
@@ -24,13 +24,13 @@
     {
       "source": "https://vk.com/club181850079",
       "community": "ГБПОУ РМ \"Ардатовский аграрный техникум\"",
-      "latest_post_id": 4873,
+      "latest_post_id": 4881,
       "fetched": 100
     },
     {
       "source": "https://vk.com/ipc_hgo_mlclass_fv_informatica",
       "community": "Ичалковский педагогический колледж",
-      "latest_post_id": 6884,
+      "latest_post_id": 6887,
       "fetched": 100
     },
     {
@@ -84,13 +84,13 @@
     {
       "source": "https://vk.com/club182790665",
       "community": "ГБПОУ РМ \"Зубово-Полянский аграрный техникум\"",
-      "latest_post_id": 2880,
+      "latest_post_id": 2882,
       "fetched": 100
     },
     {
       "source": "https://vk.com/public208110632",
       "community": "СТСУиПТ",
-      "latest_post_id": 10249,
+      "latest_post_id": 10253,
       "fetched": 100
     },
     {
@@ -102,7 +102,7 @@
     {
       "source": "https://vk.com/tkmmp",
       "community": "ГБПОУ РМ \"ТКММП им. Ю.В. Тутукова\"",
-      "latest_post_id": 179884,
+      "latest_post_id": 179893,
       "fetched": 100
     },
     {
@@ -138,13 +138,13 @@
     {
       "source": "https://vk.com/club59095536",
       "community": "МОУ \"Средняя школа №11\"",
-      "latest_post_id": 15723,
+      "latest_post_id": 15725,
       "fetched": 100
     },
     {
       "source": "https://vk.com/club148125790",
       "community": "38tv - Новости",
-      "latest_post_id": 10318,
+      "latest_post_id": 10319,
       "fetched": 100
     },
     {
@@ -228,7 +228,7 @@
     {
       "source": "https://vk.com/club351497",
       "community": "МОУ \"Лицей № 7\"",
-      "latest_post_id": 16375,
+      "latest_post_id": 16383,
       "fetched": 100
     },
     {
@@ -240,7 +240,7 @@
     {
       "source": "https://vk.com/club129705914",
       "community": "МОУ «Лицей №26» г. Саранск",
-      "latest_post_id": 15739,
+      "latest_post_id": 15741,
       "fetched": 100
     },
     {
@@ -288,7 +288,7 @@
     {
       "source": "https://vk.com/public129692291",
       "community": "МОУ \"Средняя общеобразовательная школа №28\"",
-      "latest_post_id": 9026,
+      "latest_post_id": 9028,
       "fetched": 100
     },
     {
@@ -366,7 +366,7 @@
     {
       "source": "https://vk.com/club95243821",
       "community": "Мордва ZAнаших!",
-      "latest_post_id": 11691,
+      "latest_post_id": 11692,
       "fetched": 100
     },
     {
@@ -408,7 +408,7 @@
     {
       "source": "https://vk.com/club205421801",
       "community": "Саранский медицинский колледж",
-      "latest_post_id": 5230,
+      "latest_post_id": 5231,
       "fetched": 100
     }
   ],
@@ -426,9 +426,9 @@
       "error": "VK error 15: Access denied: wall is disabled"
     }
   ],
-  "new_posts": 1,
-  "mirrored_photos": 1,
-  "published_photos": 509,
+  "new_posts": 14,
+  "mirrored_photos": 10,
+  "published_photos": 490,
   "image_errors": [],
   "built_visuals": 0,
   "built_visual_files": [],
@@ -437,7 +437,7 @@
   "visual_errors": [],
   "note": "Ошибки здесь не содержат VK-токен. mirror_url ведёт на фото в GitHub Pages; release_url — резервная копия в GitHub Release.",
   "feed_truncated": false,
-  "items_before_cap": 717,
+  "items_before_cap": 647,
   "editorial_errors": [],
   "editorial_queue_loaded": true,
   "editorial_items_total": 4,
